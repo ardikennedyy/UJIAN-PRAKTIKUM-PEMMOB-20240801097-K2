@@ -1,0 +1,13 @@
+{
+  "studyRoomBooking": "Pemesanan Ruang Studi",
+  "bookRoom": "Pesan Ruang",
+  "cancelBooking": "Batalkan Reservasi",
+  "bookingSummary": "Ringkasan Reservasi",
+  "bookerName": "Nama Pemesan",
+  "roomName": "Nama Ruang",
+  "notes": "Keterangan",
+  "bookedRooms": "Ruang Terpesan",
+  "location": "Lokasi",
+  "darkMode": "Mode Gelap",
+  "enterBookerName": "Masukkan Nama Pemesanan"
+}

@@ -1,0 +1,1 @@
+ C:\\SEMESTER\ 5\\UJIAN\ PEMMOB\\lib\\l10n\\app_localizations_en.dart C:\\SEMESTER\ 5\\UJIAN\ PEMMOB\\lib\\l10n\\app_localizations_id.dart C:\\SEMESTER\ 5\\UJIAN\ PEMMOB\\lib\\l10n\\app_localizations.dart:  C:\\SEMESTER\ 5\\UJIAN\ PEMMOB\\l10n.yaml C:\\SEMESTER\ 5\\UJIAN\ PEMMOB\\lib\\l10n\\app_en.arb C:\\SEMESTER\ 5\\UJIAN\ PEMMOB\\lib\\l10n\\app_id.arb
